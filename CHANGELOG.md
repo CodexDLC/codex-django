@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+## [0.7.1] - 2026-12-06
+
+### Changed
+
+- Widened the optional `codex-django-cli` dependency to allow all compatible minor and patch versions within major version 0 while preserving its `0.4.0` minimum.
+- Updated the locked Certifi, Filelock, Pillow, and Virtualenv releases to versions that pass the existing vulnerability audit.
+
 ## [0.7.0] - 2026-10-09
 
 ### Added
